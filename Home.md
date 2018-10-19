@@ -61,3 +61,23 @@
 29. 財部将孝、重水大智、小寺正明、五斗進、金久實.	Characterization and Classification of Adverse Drug Interactions	Genome Informatics, 22, 167-175 (2009)
 
 30. 山西芳裕、服部正泰、小寺正明、五斗進、金久實.	E-zyme: predicting potential EC numbers from the chemical transformation pattern of substrate-product pairs	Bioinformatics, 25 (12): i179-i186 (2009).
+
+31. 小寺正明、Andrew G. McDonald, Sinead Boyce, Keith F. Tipton.	Eliciting possible reaction equations and metabolic pathways involving orphan metabolites	Journal of Chemical Information and Modeling, 48 (12): 2335-2349  (2008). 
+
+32. 小寺正明、Andrew G. McDonald, Sinead Boyce, Keith F. Tipton.	Functional Group and Substructure Searching as a Tool in Metabolomics.	PLoS ONE 3(2): e1537 (2008).
+
+33. 高橋-寺田彰子、小寺正明、大島健太、古本強、松村浩由、甲斐泰、泉井桂.	Maize phosphoenolpyruvate carboxylase. Mutations at the putative binding site for glucose 6-phosphate caused desensitization and abolished responsiveness to regulatory phosphorylation	Journal of Biological Chemistry, 280 (12): 11798-11806 (2005). 
+
+34. 小寺正明、奥野恭史、服部正泰、五斗進、金久實.	Computational assignment of the EC numbers for genomic-scale analysis of enzymatic reactions	Journal of American Chemical Society, 126 (50): 16487-16498 (2004). 
+
+## 論文（査読無し）
+
+1. 尾崎克久、龍田勝輔、小寺正明、武藤愛、吉川寛.	Evolution of gustatory sensing mechanism for host selection in swallowtail butterflies	Chemical Senses 41 (9), E228-E228 (2016).
+
+2. 小寺正明、平川美夏、時松敏明、五斗進、金久實.	The KEGG databases and tools facilitating omics analysis: latest developments involving human diseases and pharmaceuticals	Methods in molecular biology, 802, 19-39 (2012). 
+
+3. 小寺正明、時松敏明、中川善一、守屋勇樹、金久實、五斗進.	Development of a simplified method for compound graph matching in enzyme reactions.	IPSJ SIG Technical Report, Vol.2011-BIO-24, No.2 (2011).
+
+4. 小寺正明、服部正泰、呉敏児、山本留美子、米納朋子、藪崎純子、外村孝一郎、五斗進、金久實.	RPAIR: a reactant-pair database representing chemical changes in enzymatic reactions. 	Genome Informatics, 15, P062 (2004)
+
+## 総説
