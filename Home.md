@@ -41,3 +41,23 @@
 19. 武藤愛、小寺正明、時松敏明、中川善一、五斗進、金久實.	Modular architecture of metabolic pathways revealed by conserved sequences of reactions	Journal of Chemical Information and Modeling, 53 (3): 613-622 (2013). 
 
 20. 山西芳裕、Edouard Pauwels、小寺正明.	Drug side-effect prediction based on the integration of chemical and biological spaces	Journal of Chemical Information and Modeling, 52 (12): 3284-3292 (2012). 
+
+21. 財部将孝、小寺正明、西村陽介、五斗進、山西芳裕.	Drug target prediction using adverse event report systems: a pharmacogenomic approach	Bioinformatics, 28 (18): i611-i618 (2012)
+
+22. 小寺正明、山西芳裕、守屋勇樹、金久實、五斗進.	GENIES: gene network inference engine based on supervised analysis	Nucleic Acids Research, 40 (W1): W162-W167 (2012). 
+
+23. 小寺正明、時松敏明、金久實、五斗進.	MUCHA: multiple chemical alignment algorithm to identify building block substructures of orphan secondary metabolites	BMC Bioinformatics, 12 (Suppl 14) S1 (2011).
+
+24. 財部将孝、重水大智、小寺正明、五斗進、金久實.	Network-based analysis and characterization of adverse drug-drug interactions	Journal of Chemical Information and Modeling, 51 (11): 2977-2985 (2011).
+
+25. 小寺正明、小林武史、服部正泰、時松敏明、五斗進、三原久明、金久實.	Comprehensive genomic analysis of sulfur-relay pathway genes	Genome Informatics, 24, 104-115 (2010).
+
+26. 西村陽介、時松敏明、小寺正明、五斗進、金久實.	Genome-wide analysis of plant UGT family based on sequence and substrate information	Genome Informatics, 24, 127-138 (2010).
+
+27. 山西芳裕、小寺正明、金久實、五斗進.	Drug-target interaction prediction from chemical, genomic and pharmacological data in an integrated framework	Bioinformatics, 26 (12): i246-i254 (2010).
+
+28. 守屋勇樹、重水大智、服部正泰、時松敏明、小寺正明、五斗進、金久實.	PathPred: an enzyme-catalyzed metabolic pathway prediction server	Nucleic Acids Research, 38, W138-W143 (2010). 
+
+29. 財部将孝、重水大智、小寺正明、五斗進、金久實.	Characterization and Classification of Adverse Drug Interactions	Genome Informatics, 22, 167-175 (2009)
+
+30. 山西芳裕、服部正泰、小寺正明、五斗進、金久實.	E-zyme: predicting potential EC numbers from the chemical transformation pattern of substrate-product pairs	Bioinformatics, 25 (12): i179-i186 (2009).
