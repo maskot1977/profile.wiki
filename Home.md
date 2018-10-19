@@ -1,4 +1,4 @@
-# Masaaki Kotera
+# 研究業績
 
 ## 論文（査読付き）
 
@@ -81,3 +81,27 @@
 4. 小寺正明、服部正泰、呉敏児、山本留美子、米納朋子、藪崎純子、外村孝一郎、五斗進、金久實.	RPAIR: a reactant-pair database representing chemical changes in enzymatic reactions. 	Genome Informatics, 15, P062 (2004)
 
 ## 総説
+
+1. 小寺正明.	Physicochemical property labels on molecular descriptors for improved analysis of compound-protein and compound-compound networks.	Computational Chemogenomics, Springer, 2018.
+
+2. 山西芳裕、田部井靖生、小寺正明.	Statistical Machine Learning for Agriculture and Human Health Care Based on Biomedical Big Data	In: Anderssen R., et al. (eds) Agriculture as a Metaphor for Creativity in All Human Endeavors. FMfI 2016. Mathematics for Industry, vol 28. Springer, Singapore
+
+3. 小寺正明、五斗進.	Metabolic pathway reconstruction strategies for central metabolism and natural product biosynthesis	Biophysics and Physicobiology 13:195-205 (2016)
+
+4. 小寺正明、五斗進.	教師付き学習法によるメタボローム規模での多段階代謝経路予測	生物物理 Vol. 55 (2015) No. 3 通巻319号 p. 160-163.
+
+5. 澤田隆介、小寺正明、山西芳裕.	Benchmarking a wide range of chemical descriptors for drug-target interaction prediction using a chemogenomic approach.	Molecular Informatics, 33(11-12), pp 719–731, 2014
+
+6. 小寺正明、五斗進、金久實.	Predictive genomic and metabolomic analysis for the standardization of enzyme data	Perspectives in Science, 1, 24-32 (2014).
+
+7. 山田一作、木下聖子、松原正陽、土屋伸一郎、小寺正明、田中健一、藤田典昭、鹿内俊秀、加藤雅樹.	WURCS: Web3 Unique Representation of Carbohydrate Structures for Semantic Web	Glycobiology, Vol. 24. No. 11., 2014.
+
+8. 小寺正明.	代謝反応予測のケミカルバイオインフォマティクス	CICSJ Bulletin, 31 (2): 30-33 (2013).
+
+9. 服部正泰、小寺正明.	Chemoinformatics on Metabolic Pathways: Attaching Biochemical Information on Putative Enzymatic Reactions	"Bioinformatics: Concepts, Methodologies, Tools, and Applications", Chapter 52, 986-1009, IGI Global (2013).
+
+10. 小寺正明、守屋勇樹、時松敏明、金久實、五斗進.	KEGG and GenomeNet, New Developments, Metagenomic Analysis	Encyclopedia of Metagenomics (Springer Reference), Springer-Verlag Berlin Heidelberg (2012). 
+
+11. 小寺正明.	パスウェイデータベースの選び方と使い方	『実験医学増刊Vol.29 No.15「使えるデータベース・ウェブツール」』第2章6、104-109頁(2011). 
+
+12. 時松敏明、小寺正明、五斗進、金久實.	KEGG and GenomeNet resources for predicting protein function from omics data including KEGG PLANT Resource	Protein function prediction for omics era, Chapter 14, 271-288, Springer (2011).
