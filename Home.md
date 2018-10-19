@@ -105,3 +105,46 @@
 11. 小寺正明.	パスウェイデータベースの選び方と使い方	『実験医学増刊Vol.29 No.15「使えるデータベース・ウェブツール」』第2章6、104-109頁(2011). 
 
 12. 時松敏明、小寺正明、五斗進、金久實.	KEGG and GenomeNet resources for predicting protein function from omics data including KEGG PLANT Resource	Protein function prediction for omics era, Chapter 14, 271-288, Springer (2011).
+
+## 招待講演（国内会議）
+
+1. 小寺正明.	KNApSAcKデータベースを用いた昆虫・植物間化学的相互作用解析	トーゴーの日シンポジウム2016（東京大学弥生講堂）
+
+2. 小寺正明.	化学情報学と生命情報学の融合による群集生態学	第38回ケモインフォマティクス討論会(東京)(2016)
+
+3. 小寺正明.	統計と聞けば疑ってかかれ	2016年 第10回 日本ゲノム微生物学会 若手の会 研究会（八王子セミナーハウス）2016 
+
+4. 小寺正明.	2015年度Oxford Journals-JSBi Prize受賞講演「生命情報と化学情報の融合解析による生体分子間相互作用と代謝経路予測の研究」	生命医薬情報学連合大会2015年会, 京都大学(2015).
+
+## 受賞歴
+
+1. 小寺正明.	2015年度Oxford Journals-JSBi Prize受賞講演「生命情報と化学情報の融合解析による生体分子間相互作用と代謝経路予測の研究」	生命医薬情報学連合大会2015年会, 京都大学(2015).
+
+## 主な口頭発表（国際学会）
+
+1. 小寺正明.	Simultaneous prediction of enzyme orthologs from chemical transformation patterns for de novo metabolic pathway reconstruction.	The 24th Annual International Conference on Intelligent Systems for Molecular Biology (ISMB 2016), Orlando, Florida, USA (2016).
+
+2. 小寺正明.	Metabolome-scale de novo pathway reconstruction using regioisomer-sensitive graph alignments.	Joint conference of the 23rd Annual International Conference on Intelligent Systems for Molecular Biology and the 14th European Conference on Computational Biology (ISMB/ECCB2015), Dublin, Germany (2015).
+
+3. 小寺正明.	PIERO ontology for analysis of biochemical transformations: effective implementation of reaction information in the IUBMB enzyme list.	The 25th International Conference on Genome Informatics (GIW), Tokyo (2014).
+
+4. 小寺正明.	Metabolome-scale prediction of intermediate compounds in multistep metabolic pathways with a recursive supervised approach.	The 22nd Annual International Conference on Intelligent Systems for Molecular Biology (ISMB 2014), Boston, USA (2014).
+
+5. 小寺正明.	KCF-S: KEGG Chemical Function and Substructure for improved interpretability and prediction in chemical bioinformatics	The 24th International Conference on Genome Informatics (GIW), Singapore (2013).
+
+6. 小寺正明.	Supervised learning of enzymatic reaction likeness for de novo reconstruction of metabolic pathways	The 13th Annual International Workshop on Bioinformatics and Systems Biology (IBSB), Kyoto, Japan (2013).
+
+7. 小寺正明.	Supervised de novo reconstruction of metabolic pathways from metabolome-scale compound sets.	Joint conference of the 21st Annual International Conference on Intelligent Systems for Molecular Biology and the 12th European Conference on Computational Biology (ISMB/ECCB), Berlin, Germany (2013).
+
+8. 小寺正明.	MUCHA: multiple chemical alignment algorithm to identify building block substructures of orphan secondary metabolites.	The 22nd International Conference on Genome Informatics (GIW), Busan, South Korea (2011).
+
+9. 小寺正明.	Comprehensive Genomic Analysis of Sulfur-relay Pathway Genes.
+	The 10th Annual International Workshop on Bioinformatics and Systems Biology (IBSB), Kyoto, Japan (2010).
+
+10. 山西芳裕、小寺正明.	E-zyme: predicting potential EC numbers from the chemical transformation pattern of substrate-product pairs.	Joint conference of the 17th Annual International Conference on Intelligent Systems for Molecular Biology and the 8th European Conference on Computational Biology (ISMB/ECCB), Stockholm, Sweden (2009).
+
+11. 小寺正明.	Substructure searching and tracing as a tool in metabolomics.	Chemical Annotation Workshop, Kyoto, Japan (2007).
+
+12. 小寺正明.	Systematic Classification of Enzymatic Reactions and Its Application to Analysis of Ortholog Candidates. 	The 3rd Annual International Workshop on Bioinformatics and Systems Biology (IBSB), Dresden, Germany (2003).
+
+## 主な口頭発表（国内学会）
