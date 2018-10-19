@@ -22,3 +22,22 @@
 
 10. 小寺正明、田部井靖生、山西芳裕、武藤愛、守屋勇樹、時松敏明、五斗進.	Metabolome-scale prediction of intermediate compounds in multistep metabolic pathways with a recursive supervised approach.	Bioinformatics. Jun 15;30(12):i165-i174 (2014)
 
+11. 田中健一、木下聖子、小寺正明、澤木弘道、土屋伸一郎、藤田典昭、鹿内俊秀、加藤雅樹、河野信、山田一作、成松久.	WURCS: the Web3 unique representation of carbohydrate structures.	J Chem Inf Model. Jun 23;54(6):1558-1566 (2014).
+
+12. 山西芳裕、小寺正明、守屋勇樹、澤田隆介、金久實、五斗進.	DINIES: drug-target interaction network inference engine based on supervised analysis.	Nucleic Acids Res. Jul;42(Web Server issue):W39-45 (2014).
+
+13. 水谷紗弥佳、野呂洋介、小寺正明、五斗進.	Pharmacoepidemiological characterization of drug-induced adverse reaction clusters towards understanding of their mechanisms.	Comput Biol Chem. Jun;50:50-59 (2014).
+
+14. 片山俊明、他84名（うち小寺正明は46番目）	BioHackathon series in 2011 and 2012: penetration of ontology and linked data in life science domains.	J Biomed Semantics. Feb 5;5(1):5 (2014).
+
+15. 小寺正明、田部井靖生、山西芳裕、守屋勇樹、時松敏明、金久實、五斗進.	KCF-S: KEGG Chemical Function and Substructure for improved interpretability and prediction in chemical bioinformatics	BMC Systems Biology, 7 Suppl 6:S2 (2013).
+
+16. 岩田浩明、水谷紗弥佳、田部井靖生、小寺正明、五斗進、山西芳裕.	Inferring protein domains associated with drug side effects based on drug-target interaction network	BMC Systems Biology, 7 Suppl 6:S18 (2013).
+
+17. 田部井靖生、岸本章宏、小寺正明、山西芳裕.	Succinct Interval-Splitting Tree for Scalable Similarity Search of Compound-Protein Pairs with Property Constraints	Proceedings of the 19th ACM SIGKDD international conference on Knowledge discovery and data mining, 176-184, (2013).
+
+18. 小寺正明、田部井靖生、山西芳裕、時松敏明、五斗進.	Supervised de novo reconstruction of metabolic pathways from metabolome- scale compound sets	Bioinformatics, 29 (13), i135-i144 (2013).
+
+19. 武藤愛、小寺正明、時松敏明、中川善一、五斗進、金久實.	Modular architecture of metabolic pathways revealed by conserved sequences of reactions	Journal of Chemical Information and Modeling, 53 (3): 613-622 (2013). 
+
+20. 山西芳裕、Edouard Pauwels、小寺正明.	Drug side-effect prediction based on the integration of chemical and biological spaces	Journal of Chemical Information and Modeling, 52 (12): 3284-3292 (2012). 
