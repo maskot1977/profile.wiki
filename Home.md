@@ -2,73 +2,75 @@
 
 ## 論文（査読付き）
 
-1. 佐方冬彩子、小寺正明、田中健一、中野博史、浮田昌一、白沢楽、冨谷茂隆、船津公人. 	 Developing Novel Descriptors to Predict Physical Properties of Inorganic Compounds from Compositional Formula. 	 Journal of Computer Aided Chemistry (2018).
+1. 田部井靖生、小寺正明、山西芳裕. Network-based characterization of drug-protein interaction signatures with a space-efficient approach, 17th Asia Pacific Bioinformatics Conference (APBC), 2019. 
 
-2. 武藤愛、竹本和広、金谷重彦、仲里猛留、時松敏明、松本夏史、河野麻予、忠鉢裕子、尾崎克久、小寺正明. 	 Data integration aids understanding of butterfly–host plant networks. 	 Scientific Reports, Mar 6;7:43368 (2017).
+2. 佐方冬彩子、小寺正明、田中健一、中野博史、浮田昌一、白沢楽、冨谷茂隆、船津公人. 	 Developing Novel Descriptors to Predict Physical Properties of Inorganic Compounds from Compositional Formula. 	 Journal of Computer Aided Chemistry (2018).
 
-3. 岩田通夫、澤田隆介、岩田浩明、小寺正明、山西芳裕.	Elucidating the modes of action for bioactive compounds in a cell-specific manner by large-scale chemically-induced transcriptomics.	Scientific Reports, Jan 10;7:40164 (2017).
+3. 武藤愛、竹本和広、金谷重彦、仲里猛留、時松敏明、松本夏史、河野麻予、忠鉢裕子、尾崎克久、小寺正明. 	 Data integration aids understanding of butterfly–host plant networks. 	 Scientific Reports, Mar 6;7:43368 (2017).
 
-4. 田部井靖生、山西芳裕、小寺正明.	Simultaneous prediction of enzyme orthologs from chemical transformation patterns for de novo metabolic pathway reconstruction.	Bioinformatics. Jun 15;32(12):i278-i287 (2016).
+4. 岩田通夫、澤田隆介、岩田浩明、小寺正明、山西芳裕.	Elucidating the modes of action for bioactive compounds in a cell-specific manner by large-scale chemically-induced transcriptomics.	Scientific Reports, Jan 10;7:40164 (2017).
 
-5. 守屋勇樹、山田拓司、奥田修二郎、中川善一、小寺正明、時松敏明、金久實、五斗進.	Identification of Enzyme Genes Using Chemical Structure Alignments of Substrate-Product Pairs.	J Chem Inf Model. Mar 28;56(3):510-516 (2016).
+5. 田部井靖生、山西芳裕、小寺正明.	Simultaneous prediction of enzyme orthologs from chemical transformation patterns for de novo metabolic pathway reconstruction.	Bioinformatics. Jun 15;32(12):i278-i287 (2016).
 
-6. 岩田浩明、澤田隆介、水谷紗弥佳、小寺正明、山西芳裕.	Large-Scale Prediction of Beneficial Drug Combinations Using Drug Efficacy and Target Profiles.	J Chem Inf Model. Dec 28;55(12):2705-16 (2015)
+6. 守屋勇樹、山田拓司、奥田修二郎、中川善一、小寺正明、時松敏明、金久實、五斗進.	Identification of Enzyme Genes Using Chemical Structure Alignments of Substrate-Product Pairs.	J Chem Inf Model. Mar 28;56(3):510-516 (2016).
 
-7. 山西芳裕、田部井靖生、小寺正明.	Metabolome-scale de novo pathway reconstruction using regioisomer-sensitive graph alignments.	Bioinformatics. Jun 15;31(12):i161-70 (2015)
+7. 岩田浩明、澤田隆介、水谷紗弥佳、小寺正明、山西芳裕.	Large-Scale Prediction of Beneficial Drug Combinations Using Drug Efficacy and Target Profiles.	J Chem Inf Model. Dec 28;55(12):2705-16 (2015)
 
-8. 金昭、小寺正明、五斗進.	Virus proteins similar to human proteins as possible disturbance on human pathways	Syst Synth Biol. Dec;8(4):283-295 (2014)
+8. 山西芳裕、田部井靖生、小寺正明.	Metabolome-scale de novo pathway reconstruction using regioisomer-sensitive graph alignments.	Bioinformatics. Jun 15;31(12):i161-70 (2015)
 
-9. 小寺正明、西村陽介、中川善一、武藤愛、守屋勇樹、岡本忍、川島修一、片山俊明、時松敏明、金久實、五斗進.	PIERO ontology for analysis of biochemical transformations: effective implementation of reaction information in the IUBMB enzyme list	J Bioinform Comput Biol. Dec;12(6):1442001 (2014)
+9. 金昭、小寺正明、五斗進.	Virus proteins similar to human proteins as possible disturbance on human pathways	Syst Synth Biol. Dec;8(4):283-295 (2014)
 
-10. 小寺正明、田部井靖生、山西芳裕、武藤愛、守屋勇樹、時松敏明、五斗進.	Metabolome-scale prediction of intermediate compounds in multistep metabolic pathways with a recursive supervised approach.	Bioinformatics. Jun 15;30(12):i165-i174 (2014)
+10. 小寺正明、西村陽介、中川善一、武藤愛、守屋勇樹、岡本忍、川島修一、片山俊明、時松敏明、金久實、五斗進.	PIERO ontology for analysis of biochemical transformations: effective implementation of reaction information in the IUBMB enzyme list	J Bioinform Comput Biol. Dec;12(6):1442001 (2014)
 
-11. 田中健一、木下聖子、小寺正明、澤木弘道、土屋伸一郎、藤田典昭、鹿内俊秀、加藤雅樹、河野信、山田一作、成松久.	WURCS: the Web3 unique representation of carbohydrate structures.	J Chem Inf Model. Jun 23;54(6):1558-1566 (2014).
+11. 小寺正明、田部井靖生、山西芳裕、武藤愛、守屋勇樹、時松敏明、五斗進.	Metabolome-scale prediction of intermediate compounds in multistep metabolic pathways with a recursive supervised approach.	Bioinformatics. Jun 15;30(12):i165-i174 (2014)
 
-12. 山西芳裕、小寺正明、守屋勇樹、澤田隆介、金久實、五斗進.	DINIES: drug-target interaction network inference engine based on supervised analysis.	Nucleic Acids Res. Jul;42(Web Server issue):W39-45 (2014).
+12. 田中健一、木下聖子、小寺正明、澤木弘道、土屋伸一郎、藤田典昭、鹿内俊秀、加藤雅樹、河野信、山田一作、成松久.	WURCS: the Web3 unique representation of carbohydrate structures.	J Chem Inf Model. Jun 23;54(6):1558-1566 (2014).
 
-13. 水谷紗弥佳、野呂洋介、小寺正明、五斗進.	Pharmacoepidemiological characterization of drug-induced adverse reaction clusters towards understanding of their mechanisms.	Comput Biol Chem. Jun;50:50-59 (2014).
+13. 山西芳裕、小寺正明、守屋勇樹、澤田隆介、金久實、五斗進.	DINIES: drug-target interaction network inference engine based on supervised analysis.	Nucleic Acids Res. Jul;42(Web Server issue):W39-45 (2014).
 
-14. 片山俊明、他84名（うち小寺正明は46番目）	BioHackathon series in 2011 and 2012: penetration of ontology and linked data in life science domains.	J Biomed Semantics. Feb 5;5(1):5 (2014).
+14. 水谷紗弥佳、野呂洋介、小寺正明、五斗進.	Pharmacoepidemiological characterization of drug-induced adverse reaction clusters towards understanding of their mechanisms.	Comput Biol Chem. Jun;50:50-59 (2014).
 
-15. 小寺正明、田部井靖生、山西芳裕、守屋勇樹、時松敏明、金久實、五斗進.	KCF-S: KEGG Chemical Function and Substructure for improved interpretability and prediction in chemical bioinformatics	BMC Systems Biology, 7 Suppl 6:S2 (2013).
+15. 片山俊明、他84名（うち小寺正明は46番目）	BioHackathon series in 2011 and 2012: penetration of ontology and linked data in life science domains.	J Biomed Semantics. Feb 5;5(1):5 (2014).
 
-16. 岩田浩明、水谷紗弥佳、田部井靖生、小寺正明、五斗進、山西芳裕.	Inferring protein domains associated with drug side effects based on drug-target interaction network	BMC Systems Biology, 7 Suppl 6:S18 (2013).
+16. 小寺正明、田部井靖生、山西芳裕、守屋勇樹、時松敏明、金久實、五斗進.	KCF-S: KEGG Chemical Function and Substructure for improved interpretability and prediction in chemical bioinformatics	BMC Systems Biology, 7 Suppl 6:S2 (2013).
 
-17. 田部井靖生、岸本章宏、小寺正明、山西芳裕.	Succinct Interval-Splitting Tree for Scalable Similarity Search of Compound-Protein Pairs with Property Constraints	Proceedings of the 19th ACM SIGKDD international conference on Knowledge discovery and data mining, 176-184, (2013).
+17. 岩田浩明、水谷紗弥佳、田部井靖生、小寺正明、五斗進、山西芳裕.	Inferring protein domains associated with drug side effects based on drug-target interaction network	BMC Systems Biology, 7 Suppl 6:S18 (2013).
 
-18. 小寺正明、田部井靖生、山西芳裕、時松敏明、五斗進.	Supervised de novo reconstruction of metabolic pathways from metabolome- scale compound sets	Bioinformatics, 29 (13), i135-i144 (2013).
+18. 田部井靖生、岸本章宏、小寺正明、山西芳裕.	Succinct Interval-Splitting Tree for Scalable Similarity Search of Compound-Protein Pairs with Property Constraints	Proceedings of the 19th ACM SIGKDD international conference on Knowledge discovery and data mining, 176-184, (2013).
 
-19. 武藤愛、小寺正明、時松敏明、中川善一、五斗進、金久實.	Modular architecture of metabolic pathways revealed by conserved sequences of reactions	Journal of Chemical Information and Modeling, 53 (3): 613-622 (2013). 
+19. 小寺正明、田部井靖生、山西芳裕、時松敏明、五斗進.	Supervised de novo reconstruction of metabolic pathways from metabolome- scale compound sets	Bioinformatics, 29 (13), i135-i144 (2013).
 
-20. 山西芳裕、Edouard Pauwels、小寺正明.	Drug side-effect prediction based on the integration of chemical and biological spaces	Journal of Chemical Information and Modeling, 52 (12): 3284-3292 (2012). 
+20. 武藤愛、小寺正明、時松敏明、中川善一、五斗進、金久實.	Modular architecture of metabolic pathways revealed by conserved sequences of reactions	Journal of Chemical Information and Modeling, 53 (3): 613-622 (2013). 
 
-21. 財部将孝、小寺正明、西村陽介、五斗進、山西芳裕.	Drug target prediction using adverse event report systems: a pharmacogenomic approach	Bioinformatics, 28 (18): i611-i618 (2012)
+21. 山西芳裕、Edouard Pauwels、小寺正明.	Drug side-effect prediction based on the integration of chemical and biological spaces	Journal of Chemical Information and Modeling, 52 (12): 3284-3292 (2012). 
 
-22. 小寺正明、山西芳裕、守屋勇樹、金久實、五斗進.	GENIES: gene network inference engine based on supervised analysis	Nucleic Acids Research, 40 (W1): W162-W167 (2012). 
+22. 財部将孝、小寺正明、西村陽介、五斗進、山西芳裕.	Drug target prediction using adverse event report systems: a pharmacogenomic approach	Bioinformatics, 28 (18): i611-i618 (2012)
 
-23. 小寺正明、時松敏明、金久實、五斗進.	MUCHA: multiple chemical alignment algorithm to identify building block substructures of orphan secondary metabolites	BMC Bioinformatics, 12 (Suppl 14) S1 (2011).
+23. 小寺正明、山西芳裕、守屋勇樹、金久實、五斗進.	GENIES: gene network inference engine based on supervised analysis	Nucleic Acids Research, 40 (W1): W162-W167 (2012). 
 
-24. 財部将孝、重水大智、小寺正明、五斗進、金久實.	Network-based analysis and characterization of adverse drug-drug interactions	Journal of Chemical Information and Modeling, 51 (11): 2977-2985 (2011).
+24. 小寺正明、時松敏明、金久實、五斗進.	MUCHA: multiple chemical alignment algorithm to identify building block substructures of orphan secondary metabolites	BMC Bioinformatics, 12 (Suppl 14) S1 (2011).
 
-25. 小寺正明、小林武史、服部正泰、時松敏明、五斗進、三原久明、金久實.	Comprehensive genomic analysis of sulfur-relay pathway genes	Genome Informatics, 24, 104-115 (2010).
+25. 財部将孝、重水大智、小寺正明、五斗進、金久實.	Network-based analysis and characterization of adverse drug-drug interactions	Journal of Chemical Information and Modeling, 51 (11): 2977-2985 (2011).
 
-26. 西村陽介、時松敏明、小寺正明、五斗進、金久實.	Genome-wide analysis of plant UGT family based on sequence and substrate information	Genome Informatics, 24, 127-138 (2010).
+26. 小寺正明、小林武史、服部正泰、時松敏明、五斗進、三原久明、金久實.	Comprehensive genomic analysis of sulfur-relay pathway genes	Genome Informatics, 24, 104-115 (2010).
 
-27. 山西芳裕、小寺正明、金久實、五斗進.	Drug-target interaction prediction from chemical, genomic and pharmacological data in an integrated framework	Bioinformatics, 26 (12): i246-i254 (2010).
+27. 西村陽介、時松敏明、小寺正明、五斗進、金久實.	Genome-wide analysis of plant UGT family based on sequence and substrate information	Genome Informatics, 24, 127-138 (2010).
 
-28. 守屋勇樹、重水大智、服部正泰、時松敏明、小寺正明、五斗進、金久實.	PathPred: an enzyme-catalyzed metabolic pathway prediction server	Nucleic Acids Research, 38, W138-W143 (2010). 
+28. 山西芳裕、小寺正明、金久實、五斗進.	Drug-target interaction prediction from chemical, genomic and pharmacological data in an integrated framework	Bioinformatics, 26 (12): i246-i254 (2010).
 
-29. 財部将孝、重水大智、小寺正明、五斗進、金久實.	Characterization and Classification of Adverse Drug Interactions	Genome Informatics, 22, 167-175 (2009)
+29. 守屋勇樹、重水大智、服部正泰、時松敏明、小寺正明、五斗進、金久實.	PathPred: an enzyme-catalyzed metabolic pathway prediction server	Nucleic Acids Research, 38, W138-W143 (2010). 
 
-30. 山西芳裕、服部正泰、小寺正明、五斗進、金久實.	E-zyme: predicting potential EC numbers from the chemical transformation pattern of substrate-product pairs	Bioinformatics, 25 (12): i179-i186 (2009).
+30. 財部将孝、重水大智、小寺正明、五斗進、金久實.	Characterization and Classification of Adverse Drug Interactions	Genome Informatics, 22, 167-175 (2009)
 
-31. 小寺正明、Andrew G. McDonald, Sinead Boyce, Keith F. Tipton.	Eliciting possible reaction equations and metabolic pathways involving orphan metabolites	Journal of Chemical Information and Modeling, 48 (12): 2335-2349  (2008). 
+31. 山西芳裕、服部正泰、小寺正明、五斗進、金久實.	E-zyme: predicting potential EC numbers from the chemical transformation pattern of substrate-product pairs	Bioinformatics, 25 (12): i179-i186 (2009).
 
-32. 小寺正明、Andrew G. McDonald, Sinead Boyce, Keith F. Tipton.	Functional Group and Substructure Searching as a Tool in Metabolomics.	PLoS ONE 3(2): e1537 (2008).
+32. 小寺正明、Andrew G. McDonald, Sinead Boyce, Keith F. Tipton.	Eliciting possible reaction equations and metabolic pathways involving orphan metabolites	Journal of Chemical Information and Modeling, 48 (12): 2335-2349  (2008). 
 
-33. 高橋-寺田彰子、小寺正明、大島健太、古本強、松村浩由、甲斐泰、泉井桂.	Maize phosphoenolpyruvate carboxylase. Mutations at the putative binding site for glucose 6-phosphate caused desensitization and abolished responsiveness to regulatory phosphorylation	Journal of Biological Chemistry, 280 (12): 11798-11806 (2005). 
+33. 小寺正明、Andrew G. McDonald, Sinead Boyce, Keith F. Tipton.	Functional Group and Substructure Searching as a Tool in Metabolomics.	PLoS ONE 3(2): e1537 (2008).
 
-34. 小寺正明、奥野恭史、服部正泰、五斗進、金久實.	Computational assignment of the EC numbers for genomic-scale analysis of enzymatic reactions	Journal of American Chemical Society, 126 (50): 16487-16498 (2004). 
+34. 高橋-寺田彰子、小寺正明、大島健太、古本強、松村浩由、甲斐泰、泉井桂.	Maize phosphoenolpyruvate carboxylase. Mutations at the putative binding site for glucose 6-phosphate caused desensitization and abolished responsiveness to regulatory phosphorylation	Journal of Biological Chemistry, 280 (12): 11798-11806 (2005). 
+
+35. 小寺正明、奥野恭史、服部正泰、五斗進、金久實.	Computational assignment of the EC numbers for genomic-scale analysis of enzymatic reactions	Journal of American Chemical Society, 126 (50): 16487-16498 (2004). 
 
 ## 論文（査読無し）
 
