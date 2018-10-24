@@ -118,6 +118,10 @@
 
 4. 小寺正明.	2015年度Oxford Journals-JSBi Prize受賞講演「生命情報と化学情報の融合解析による生体分子間相互作用と代謝経路予測の研究」	生命医薬情報学連合大会2015年会, 京都大学(2015).
 
+5. Masaaki Kotera. "Metabolome-scale de novo pathway reconstruction using regioisomer-sensitive graph alignments"
+大阪大学・生命機能数理モデル検討会  （招待講演） 
+2015年9月9日 
+
 ## 受賞歴
 
 1. 小寺正明.	2015年度Oxford Journals-JSBi Prize受賞講演「生命情報と化学情報の融合解析による生体分子間相互作用と代謝経路予測の研究」	生命医薬情報学連合大会2015年会, 京都大学(2015).
