@@ -116,9 +116,13 @@
 
 3. 小寺正明.	統計と聞けば疑ってかかれ	2016年 第10回 日本ゲノム微生物学会 若手の会 研究会（八王子セミナーハウス）2016 
 
-4. 小寺正明.	2015年度Oxford Journals-JSBi Prize受賞講演「生命情報と化学情報の融合解析による生体分子間相互作用と代謝経路予測の研究」	生命医薬情報学連合大会2015年会, 京都大学(2015).
+4. 小寺正明.	天然物代謝のコンピュータ予測と群集生態学への応用
+早稲田大学シンポジウム 54号館 201教室 西早稲田キャンパス
+2016/3/14（月）14：00～15：30
 
-5. Masaaki Kotera. "Metabolome-scale de novo pathway reconstruction using regioisomer-sensitive graph alignments"
+5. 小寺正明.	2015年度Oxford Journals-JSBi Prize受賞講演「生命情報と化学情報の融合解析による生体分子間相互作用と代謝経路予測の研究」	生命医薬情報学連合大会2015年会, 京都大学(2015).
+
+6. Masaaki Kotera. "Metabolome-scale de novo pathway reconstruction using regioisomer-sensitive graph alignments"
 大阪大学・生命機能数理モデル検討会  （招待講演） 
 2015年9月9日 
 
