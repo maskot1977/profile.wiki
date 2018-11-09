@@ -41,6 +41,10 @@
 
 # 研究業績
 
+## 受賞歴
+
+1. 小寺正明.	2015年度Oxford Journals-JSBi Prize受賞講演「生命情報と化学情報の融合解析による生体分子間相互作用と代謝経路予測の研究」	生命医薬情報学連合大会2015年会, 京都大学(2015).
+
 ## 論文（査読付き）
 
 1. 田部井靖生、小寺正明、山西芳裕. Network-based characterization of drug-protein interaction signatures with a space-efficient approach, 17th Asia Pacific Bioinformatics Conference (APBC), 2019. 
@@ -170,10 +174,6 @@
 7. 小寺正明
 「再帰的教師付き学習によるメタボロームスケールでの代謝反応中間代謝物予測」
 第1回 東京海洋大学テニュアトラック教員企画による異分野交流ミニシンポジウム－生命科学の謎を解き明かす－
-
-## 受賞歴
-
-1. 小寺正明.	2015年度Oxford Journals-JSBi Prize受賞講演「生命情報と化学情報の融合解析による生体分子間相互作用と代謝経路予測の研究」	生命医薬情報学連合大会2015年会, 京都大学(2015).
 
 ## 主な口頭発表（国際学会）
 
