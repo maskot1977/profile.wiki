@@ -1,22 +1,17 @@
 # 経歴等
 
-<a href="https://www.linkedin.com/in/masaaki-kotera-8699b814/" target="_blank">Masaaki Kotera - LinkedIn</a>
-
-<a href="https://scholar.google.com/citations?user=UVyoQ7YAAAAJ&hl=ja" target="_blank">Masaaki Kotera - Google Scholar Citations</a>
-
-<a href="https://www.slideshare.net/maskot3/presentations" target="_blank">Mas Kot - SlideShare</a>
+* <a href="https://www.linkedin.com/in/masaaki-kotera-8699b814/" target="_blank">LinkedIn</a>
+* <a href="https://scholar.google.com/citations?user=UVyoQ7YAAAAJ&hl=ja" target="_blank">Google Scholar Citations</a>
+* <a href="https://www.slideshare.net/maskot3/presentations" target="_blank">SlideShare</a>
+* <a href="https://qiita.com/maskot1977" target="_blank">Qiita</a>
 
 # 役員
 
-2012年12月1日〜	国際生化学命名委員会（JCBN）準委員
-
-2015年4月1日〜	日本バイオインフォマティクス学会（JSBi） 理事
-
-2018年3月1日〜	日本化学会ケモインフォマティクス部会（CICSJ） 幹事
-
-2018年3月1日〜	日本化学会ケモインフォマティクス部会（CICSJ） 若手の会 世話人
-
-2018年4月1日〜	日本バイオインフォマティクス学会（JSBi） 幹事
+* 2012年12月1日〜	国際生化学命名委員会（JCBN）準委員
+* 2015年4月1日〜	日本バイオインフォマティクス学会（JSBi） 理事
+* 2018年3月1日〜	日本化学会ケモインフォマティクス部会（CICSJ） 幹事
+* 2018年3月1日〜	日本化学会ケモインフォマティクス部会（CICSJ） 若手の会 世話人
+* 2018年4月1日〜	日本バイオインフォマティクス学会（JSBi） 幹事
 
 # これまでの担当科目
 
