@@ -1,3 +1,7 @@
+# 経歴等
+
+<a href="https://www.linkedin.com/in/masaaki-kotera-8699b814/">LinkedIn</a>
+
 # 役員
 
 2012年12月1日〜	国際生化学命名委員会（JCBN）準委員
