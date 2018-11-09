@@ -1,8 +1,10 @@
 # 経歴等
 
-<a href="https://www.linkedin.com/in/masaaki-kotera-8699b814/">Masaaki Kotera - LinkedIn</a>
+<a href="https://www.linkedin.com/in/masaaki-kotera-8699b814/" target="_blank">Masaaki Kotera - LinkedIn</a>
 
-<a href="https://scholar.google.com/citations?user=UVyoQ7YAAAAJ&hl=ja">Masaaki Kotera - Google Scholar Citations</a>
+<a href="https://scholar.google.com/citations?user=UVyoQ7YAAAAJ&hl=ja" target="_blank">Masaaki Kotera - Google Scholar Citations</a>
+
+<a href="https://www.slideshare.net/maskot3/presentations" target="_blank">Mas Kot - SlideShare</a>
 
 # 役員
 
