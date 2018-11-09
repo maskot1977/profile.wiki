@@ -1,4 +1,4 @@
-# リンク
+# 小寺正明
 
 * <a href="https://www.linkedin.com/in/masaaki-kotera-8699b814/" target="_blank">LinkedIn</a> - 経歴等
 * <a href="https://scholar.google.com/citations?user=UVyoQ7YAAAAJ&hl=ja" target="_blank">Google Scholar Citations</a> - 出版物と引用件数
