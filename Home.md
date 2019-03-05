@@ -159,9 +159,11 @@
 
 ## 招待講演（国際会議）
 
-1. Masaaki Kotera.   "Computational identification of biosynthetic units for the understanding of secondary metabolism." Mini-symposium - Advances in Computer-Aided Molecular Design, College Doctoral Européen, University of Strasbourg, France, 22th February 2019. http://infochim.u-strasbg.fr/spip.php?rubrique257
+1. Masaaki Kotera.	"Computational identification of biosynthetic units for the understanding of secondary metabolism." Mini-symposium - Advances in Computer-Aided Molecular Design, College Doctoral Européen, University of Strasbourg, France, 22th February 2019. http://infochim.u-strasbg.fr/spip.php?rubrique257
 
 ## 招待講演（国内会議）
+
+1. 小寺正明.	チョウとその食草：知の集合からわかること	アゲハチョウのシンポジウム2 〜コンピューターが活躍する近未来の生物学〜 JT生命誌研究館, 2018年9月15日（土）
 
 1. 小寺正明.	KNApSAcKデータベースを用いた昆虫・植物間化学的相互作用解析	トーゴーの日シンポジウム2016（東京大学弥生講堂）
 
