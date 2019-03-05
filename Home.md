@@ -157,6 +157,10 @@
 
 12. 時松敏明、小寺正明、五斗進、金久實.	KEGG and GenomeNet resources for predicting protein function from omics data including KEGG PLANT Resource	Protein function prediction for omics era, Chapter 14, 271-288, Springer (2011).
 
+## 招待講演（国際会議）
+
+1. Masaaki Kotera.   "Computational identification of biosynthetic units for the understanding of secondary metabolism." Mini-symposium - Advances in Computer-Aided Molecular Design, College Doctoral Européen, University of Strasbourg, France, 22th February 2019. http://infochim.u-strasbg.fr/spip.php?rubrique257
+
 ## 招待講演（国内会議）
 
 1. 小寺正明.	KNApSAcKデータベースを用いた昆虫・植物間化学的相互作用解析	トーゴーの日シンポジウム2016（東京大学弥生講堂）
