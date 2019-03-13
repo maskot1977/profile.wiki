@@ -163,6 +163,8 @@
 
 ## 招待講演（国内会議）
 
+1. 小寺正明.	Importance of chemical information on insect-plant network	Metabolisms as Survival Strategy in Plants（生存戦略としての植物の物質代謝） 第60回日本植物生理学会年会シンポジウム05, 名古屋大学, 2019年3月13日（水）https://jspp.org/annualmeeting/60/pdf/sympo.pdf
+
 1. 小寺正明.	チョウとその食草：知の集合からわかること	アゲハチョウのシンポジウム2 〜コンピューターが活躍する近未来の生物学〜 JT生命誌研究館, 2018年9月15日（土）
 
 1. 小寺正明.	KNApSAcKデータベースを用いた昆虫・植物間化学的相互作用解析	トーゴーの日シンポジウム2016（東京大学弥生講堂）
