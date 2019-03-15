@@ -51,6 +51,10 @@
 
 ## 論文（査読付き）
 
+1. Rutger Vos et al. BioHackathon 2015: Semantics of Data for Life Sciences and Reproducible Research, F1000Research, submitted 2019.
+
+1. Toshiaki Katayama et al. BioHackathon series in 2013 and 2014: improvements of semantic interoperability in life science data and services, F1000Research, submitted 2019.
+
 1. 海東和麻、小寺正明、船津公人. Predictive Classification Models for Cytochrome P450 catalyzed Reactions using Substrate-Product Structure Differences, Molecular Informatics, submitted 2019.
 
 1. 海東和麻、小寺正明、船津公人. Novel Electrotopological Atomic Descriptors for the Prediction of Xenobiotic Cytochrome P450 Reactions, Molecular Informatics, submitted 2019.
