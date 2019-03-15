@@ -51,6 +51,8 @@
 
 ## 論文（査読付き）
 
+1. Francesca Grisoni, Claudia S. Neuhaus, Miyabi Hishinuma, Gisela Gabernet, Jan A. Hiss, Masaaki Kotera and Gisbert Schneider. De novo design of anticancer peptides by ensemble artificial neural networks, Journal of Molecular Modeling, submitted 2019.
+
 1. Rutger Vos et al. BioHackathon 2015: Semantics of Data for Life Sciences and Reproducible Research, F1000Research, submitted 2019.
 
 1. Toshiaki Katayama et al. BioHackathon series in 2013 and 2014: improvements of semantic interoperability in life science data and services, F1000Research, submitted 2019.
