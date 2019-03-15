@@ -51,6 +51,8 @@
 
 ## 論文（査読付き）
 
+1. 陳嘉修、田中健一、小寺正明、船津公人. Atom-Interpretable Neural Network (AINN): An Interpretable Purpose Deep Neural Network, Journal of Chemical Information and Modeling, submitted 2019.
+
 1. 陳嘉修、田中健一、小寺正明、船津公人. Comparison and Improvement of the Predictability and Interpretability with Ensemble Learning Models in QSPR Applications, Journal of Cheminformatics, submitted 2019.
 
 1. 田部井靖生、小寺正明、山西芳裕. Network-based characterization of drug-protein interaction signatures with a space-efficient approach, 17th Asia Pacific Bioinformatics Conference (APBC), 2019. 
