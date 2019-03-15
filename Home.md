@@ -51,6 +51,8 @@
 
 ## 論文（査読付き）
 
+1. 海東和麻、小寺正明、船津公人. Predictive Classification Models for Cytochrome P450 catalyzed Reactions using Substrate-Product Structure Differences, Molecular Informatics, submitted 2019.
+
 1. 海東和麻、小寺正明、船津公人. Novel Electrotopological Atomic Descriptors for the Prediction of Xenobiotic Cytochrome P450 Reactions, Molecular Informatics, submitted 2019.
 
 1. 陳嘉修、田中健一、小寺正明、船津公人. Atom-Interpretable Neural Network (AINN): An Interpretable Purpose Deep Neural Network, Journal of Chemical Information and Modeling, submitted 2019.
