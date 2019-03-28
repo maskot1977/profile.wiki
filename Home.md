@@ -51,7 +51,9 @@
 
 ## 論文（査読付き）
 
-1. Francesca Grisoni, Claudia S. Neuhaus, Miyabi Hishinuma, Gisela Gabernet, Jan A. Hiss, Masaaki Kotera and Gisbert Schneider. De novo design of anticancer peptides by ensemble artificial neural networks, Journal of Molecular Modeling, submitted 2019.
+1. 陳嘉修、田中健一、小寺正明、船津公人. Comparison and Improvement of the Predictability and Interpretability with Ensemble Learning Models in QSPR Applications, Journal of Cheminformatics, accepted 2019.
+
+1. Francesca Grisoni, Claudia S. Neuhaus, Miyabi Hishinuma, Gisela Gabernet, Jan A. Hiss, Masaaki Kotera and Gisbert Schneider. De novo design of anticancer peptides by ensemble artificial neural networks, Journal of Molecular Modeling, accepted 2019.
 
 1. Rutger Vos et al. BioHackathon 2015: Semantics of Data for Life Sciences and Reproducible Research, F1000Research, submitted 2019.
 
@@ -62,8 +64,6 @@
 1. 海東和麻、小寺正明、船津公人. Novel Electrotopological Atomic Descriptors for the Prediction of Xenobiotic Cytochrome P450 Reactions, Molecular Informatics, submitted 2019.
 
 1. 陳嘉修、田中健一、小寺正明、船津公人. Atom-Interpretable Neural Network (AINN): An Interpretable Purpose Deep Neural Network, Journal of Chemical Information and Modeling, submitted 2019.
-
-1. 陳嘉修、田中健一、小寺正明、船津公人. Comparison and Improvement of the Predictability and Interpretability with Ensemble Learning Models in QSPR Applications, Journal of Cheminformatics, submitted 2019.
 
 1. 田部井靖生、小寺正明、山西芳裕. Network-based characterization of drug-protein interaction signatures with a space-efficient approach, 17th Asia Pacific Bioinformatics Conference (APBC), 2019. 
 
