@@ -51,9 +51,9 @@
 
 ## 論文（査読付き）
 
-1. 陳嘉修、田中健一、小寺正明、船津公人. Comparison and Improvement of the Predictability and Interpretability with Ensemble Learning Models in QSPR Applications, Journal of Cheminformatics, accepted 2019.
+1. Francesca Grisoni, Claudia S. Neuhaus, Miyabi Hishinuma, Gisela Gabernet, Jan A. Hiss, Masaaki Kotera and Gisbert Schneider. De novo design of anticancer peptides by ensemble artificial neural networks, Journal of Molecular Modeling, (2019) 25: 112. https://doi.org/10.1007/s00894-019-4007-6 
 
-1. Francesca Grisoni, Claudia S. Neuhaus, Miyabi Hishinuma, Gisela Gabernet, Jan A. Hiss, Masaaki Kotera and Gisbert Schneider. De novo design of anticancer peptides by ensemble artificial neural networks, Journal of Molecular Modeling, accepted 2019.
+1. 陳嘉修、田中健一、小寺正明、船津公人. Comparison and Improvement of the Predictability and Interpretability with Ensemble Learning Models in QSPR Applications, Journal of Cheminformatics, accepted 2019.
 
 1. Rutger Vos et al. BioHackathon 2015: Semantics of Data for Life Sciences and Reproducible Research, F1000Research, submitted 2019.
 
