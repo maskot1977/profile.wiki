@@ -55,6 +55,8 @@
 
 ## 論文（査読付き）
 
+1. 海東和麻、小寺正明、船津公人. Predictive Classification Models for Cytochrome P450 catalyzed Reactions using Substrate-Product Structure Differences, Molecular Informatics, accepted 2019.
+
 1. 田部井靖生、小寺正明、澤田隆介、山西芳裕. Network-based characterization of drug-protein interaction signatures with a space-efficient approach, BMC Systems Biology, 2019m, 13 (Suppl 2):39, 17th Asia Pacific Bioinformatics Conference (APBC), 2019. https://doi.org/10.1186/s12918-019-0691-1
 
 1. Francesca Grisoni, Claudia S. Neuhaus, Miyabi Hishinuma, Gisela Gabernet, Jan A. Hiss, Masaaki Kotera and Gisbert Schneider. De novo design of anticancer peptides by ensemble artificial neural networks, Journal of Molecular Modeling, (2019) 25: 112. https://doi.org/10.1007/s00894-019-4007-6 
@@ -64,8 +66,6 @@
 1. Rutger Vos et al. BioHackathon 2015: Semantics of Data for Life Sciences and Reproducible Research, F1000Research, submitted 2019.
 
 1. Toshiaki Katayama et al. BioHackathon series in 2013 and 2014: improvements of semantic interoperability in life science data and services, F1000Research, submitted 2019.
-
-1. 海東和麻、小寺正明、船津公人. Predictive Classification Models for Cytochrome P450 catalyzed Reactions using Substrate-Product Structure Differences, Molecular Informatics, submitted 2019.
 
 1. 海東和麻、小寺正明、船津公人. Novel Electrotopological Atomic Descriptors for the Prediction of Xenobiotic Cytochrome P450 Reactions, Molecular Informatics, submitted 2019.
 
