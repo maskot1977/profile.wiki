@@ -1,6 +1,6 @@
 # 小寺正明
 
-* <a href="https://www.linkedin.com/in/masaaki-kotera-8699b814/" target="_blank">LinkedIn</a> - 経歴等
+* <a href="https://www.linkedin.com/in/masaaki-kotera-8699b814/" target="_blank">LinkedIn</a>, <a href="https://www.researchgate.net/profile/Masaaki_Kotera">Research Gate</a> - 経歴等
 * <a href="https://scholar.google.com/citations?user=UVyoQ7YAAAAJ&hl=ja" target="_blank">Google Scholar Citations</a> - 出版物と引用件数
 * <a href="https://www.slideshare.net/maskot3/presentations" target="_blank">SlideShare</a> - 発表資料
 * <a href="https://qiita.com/maskot1977" target="_blank">Qiita</a> - プログラミング開発
