@@ -55,6 +55,8 @@
 
 ## 論文（査読付き）
 
+1. 菅原悠樹、小寺正明、田中健一、船津公人. Ensemble Machine Learning and Applicability Domain Estimation for Fluorescence Properties and its Application to Structural Design, Journal of Computer Aided Chemistry, 2019, 20, 7-17. https://doi.org/10.2751/jcac.20.7
+
 1. 海東和麻、小寺正明、船津公人. Predictive Classification Models for Cytochrome P450 catalyzed Reactions using Substrate-Product Structure Differences, Molecular Informatics, accepted 2019.
 
 1. 田部井靖生、小寺正明、澤田隆介、山西芳裕. Network-based characterization of drug-protein interaction signatures with a space-efficient approach, BMC Systems Biology, 2019m, 13 (Suppl 2):39, 17th Asia Pacific Bioinformatics Conference (APBC), 2019. https://doi.org/10.1186/s12918-019-0691-1
