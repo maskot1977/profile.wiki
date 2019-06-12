@@ -55,6 +55,8 @@
 
 ## 論文（査読付き）
 
+1. 海東和麻、小寺正明、船津公人. Novel Electrotopological Atomic Descriptors for the Prediction of Xenobiotic Cytochrome P450 Reactions, Molecular Informatics, submitted 2019. https://doi.org/10.1002/minf.201900010
+
 1. 菅原悠樹、小寺正明、田中健一、船津公人. Ensemble Machine Learning and Applicability Domain Estimation for Fluorescence Properties and its Application to Structural Design, Journal of Computer Aided Chemistry, 2019, 20, 7-17. https://doi.org/10.2751/jcac.20.7
 
 1. 海東和麻、小寺正明、船津公人. Predictive Classification Models for Cytochrome P450 catalyzed Reactions using Substrate-Product Structure Differences, Molecular Informatics, accepted 2019.
@@ -68,8 +70,6 @@
 1. Rutger Vos et al. BioHackathon 2015: Semantics of Data for Life Sciences and Reproducible Research, F1000Research, submitted 2019.
 
 1. Toshiaki Katayama et al. BioHackathon series in 2013 and 2014: improvements of semantic interoperability in life science data and services, F1000Research, submitted 2019.
-
-1. 海東和麻、小寺正明、船津公人. Novel Electrotopological Atomic Descriptors for the Prediction of Xenobiotic Cytochrome P450 Reactions, Molecular Informatics, submitted 2019.
 
 1. 陳嘉修、田中健一、小寺正明、船津公人. Atom-Interpretable Neural Network (AINN): An Interpretable Purpose Deep Neural Network, Journal of Chemical Information and Modeling, submitted 2019.
 
