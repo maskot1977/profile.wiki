@@ -57,7 +57,7 @@
 
 1. Shohei Takase, Kota Kera, Yoshiki Nagashima, Kazuto Mannen, Tsutomu Hosouchi, Sayaka Shinpo, Moeka Kawashima, Yuki Kotake, Hiroki Yamada, Yusuke Saga, Junnosuke Otaka, Hiroshi Araya, Masaaki Kotera, Hideyuki Suzuki, and Tetsuo Kushiro. Allylic hydroxylation by cytochrome P450 from Momordica charantia triggers key transformations to produce a variety of bitter cucurbitacins. Journal of Biological Chemistry, submitted 2019.
 
-1. 海東和麻、小寺正明、船津公人. Novel Electrotopological Atomic Descriptors for the Prediction of Xenobiotic Cytochrome P450 Reactions, Molecular Informatics, submitted 2019. https://doi.org/10.1002/minf.201900010
+1. 海東和麻、小寺正明、船津公人. Novel Electrotopological Atomic Descriptors for the Prediction of Xenobiotic Cytochrome P450 Reactions, Molecular Informatics, 2019. https://doi.org/10.1002/minf.201900010
 
 1. 菅原悠樹、小寺正明、田中健一、船津公人. Ensemble Machine Learning and Applicability Domain Estimation for Fluorescence Properties and its Application to Structural Design, Journal of Computer Aided Chemistry, 2019, 20, 7-17. https://doi.org/10.2751/jcac.20.7
 
