@@ -55,6 +55,8 @@
 
 ## 論文（査読付き）
 
+1. Kohei Amano, Tsubasa Matsumoto, Kenichi Tanaka, Kimito Funatsu & Masaaki Kotera. Metabolic disassembler for understanding and predicting the biosynthetic units of natural products. BMC Bioinformatics volume 20, Article number: 728 (2019)
+
 1. Shohei Takase, Kota Kera, Yoshiki Nagashima, Kazuto Mannen, Tsutomu Hosouchi, Sayaka Shinpo, Moeka Kawashima, Yuki Kotake, Hiroki Yamada, Yusuke Saga, Junnosuke Otaka, Hiroshi Araya, Masaaki Kotera, Hideyuki Suzuki, and Tetsuo Kushiro. Allylic hydroxylation by cytochrome P450 from Momordica charantia triggers key transformations to produce a variety of bitter cucurbitacins. Journal of Biological Chemistry, submitted 2019.
 
 1. 海東和麻、小寺正明、船津公人. Novel Electrotopological Atomic Descriptors for the Prediction of Xenobiotic Cytochrome P450 Reactions, Molecular Informatics, 2019. https://doi.org/10.1002/minf.201900010
