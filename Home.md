@@ -55,6 +55,8 @@
 
 ## 論文（査読付き）
 
+1. 陳嘉修、田中健一、小寺正明、船津公人. Comparison and Improvement of the Predictability and Interpretability with Ensemble Learning Models in QSPR Applications, Journal of Cheminformatics volume 12, Article number: 19 (2020). 
+
 1. Kohei Amano, Tsubasa Matsumoto, Kenichi Tanaka, Kimito Funatsu & Masaaki Kotera. Metabolic disassembler for understanding and predicting the biosynthetic units of natural products. BMC Bioinformatics volume 20, Article number: 728 (2019)
 
 1. Shohei Takase, Kota Kera, Yoshiki Nagashima, Kazuto Mannen, Tsutomu Hosouchi, Sayaka Shinpo, Moeka Kawashima, Yuki Kotake, Hiroki Yamada, Yusuke Saga, Junnosuke Otaka, Hiroshi Araya, Masaaki Kotera, Hideyuki Suzuki, and Tetsuo Kushiro. Allylic hydroxylation by cytochrome P450 from Momordica charantia triggers key transformations to produce a variety of bitter cucurbitacins. Journal of Biological Chemistry, submitted 2019.
@@ -68,8 +70,6 @@
 1. 田部井靖生、小寺正明、澤田隆介、山西芳裕. Network-based characterization of drug-protein interaction signatures with a space-efficient approach, BMC Systems Biology, 2019m, 13 (Suppl 2):39, 17th Asia Pacific Bioinformatics Conference (APBC), 2019. https://doi.org/10.1186/s12918-019-0691-1
 
 1. Francesca Grisoni, Claudia S. Neuhaus, Miyabi Hishinuma, Gisela Gabernet, Jan A. Hiss, Masaaki Kotera and Gisbert Schneider. De novo design of anticancer peptides by ensemble artificial neural networks, Journal of Molecular Modeling, (2019) 25: 112. https://doi.org/10.1007/s00894-019-4007-6 
-
-1. 陳嘉修、田中健一、小寺正明、船津公人. Comparison and Improvement of the Predictability and Interpretability with Ensemble Learning Models in QSPR Applications, Journal of Cheminformatics, accepted 2019.
 
 1. Rutger Vos et al. BioHackathon 2015: Semantics of Data for Life Sciences and Reproducible Research, F1000Research, submitted 2019.
 
